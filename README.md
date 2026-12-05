@@ -8,6 +8,10 @@ The Funding Channels Model provides a structured approach to describing how open
 
 It aims to establish a common vocabulary for understanding funding channels and assessing their availability, accessibility and practical implementation.
 
+## Documentation
+
+- [Funding Channels Model](MODEL.md) — Definitions, classification and characteristics of funding channels.
+
 ## Scope
 
 - Direct financial contributions
