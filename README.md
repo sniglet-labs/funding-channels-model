@@ -10,8 +10,10 @@ It aims to establish a common vocabulary for understanding funding channels and 
 
 ## Documentation
 
-- [Funding Channels Model](MODEL.md) — Definitions, classification and characteristics of funding channels.
-- [Assessment methodology](ASSESSMENT.md) — Methodology and criteria for evidence-based assessments.
+- [Funding Channels Model](MODEL.md) — Definitions and classification of funding channels.
+- [Assessment methodology](ASSESSMENT.md) — Principles, scope and assessment process.
+- [Assessment criteria](CRITERIA.md) — Channel-level and project-level assessment criteria.
+- [Scoring model](SCORING.md) — Scoring levels, decision rules and reporting requirements.
 
 ## Scope
 
