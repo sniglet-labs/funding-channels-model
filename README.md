@@ -17,8 +17,11 @@ It aims to establish a common vocabulary for understanding funding channels and 
 
 ## Scope
 
-- Direct financial contributions
-- Indirect funding through services and procurement
+- Purchasing
+- Donating
+- People
+- Product
+- Governance
 - Funding channel characteristics
 - Assessment criteria and evidence requirements
 - Supporting documentation and examples
