@@ -2,85 +2,128 @@
 
 ## Purpose
 
-This document defines the criteria used to assess
-funding channels described in the [Funding Channels Model](MODEL.md).
+This document defines the criteria for assessing
+funding channels and project-level funding readiness.
 
 The criteria are applied in accordance with the
 [Assessment Methodology](ASSESSMENT.md).
 
-## Generic criteria
+## Channel-level criteria
 
-### AC-01 — Discoverability
+These criteria apply to each funding channel defined
+in the [Funding Channels Model](MODEL.md).
 
-Can potential contributors find the funding channel
-through official project resources?
+| ID | Criterion | Assessment question |
+|---|---|---|
+| CC-01 | Discoverability | Can potential contributors find the funding channel? |
+| CC-02 | Clarity | Can potential contributors understand how the funding channel works? |
+| CC-03 | Accessibility | Can potential contributors access the funding mechanism? |
+| CC-04 | Functionality | Is there verifiable evidence of actual use of the funding channel? |
 
-Evidence:
+### Evidence requirements
 
-- References on the official project website.
-- References in the source code repository.
+#### CC-01 — Discoverability
+
+- References on official project websites.
+- References in source code repositories.
 - References in official project documentation.
 
-### AC-02 — Clarity
-
-Can potential contributors understand how the funding
-channel works?
-
-Evidence:
+#### CC-02 — Clarity
 
 - Description of the funding mechanism.
 - Identification of the funding recipient.
-- Explanation of how to contribute.
+- Explanation of the contribution process.
 
-### AC-03 — Accessibility
-
-Can potential contributors access the funding mechanism?
-
-Evidence:
+#### CC-03 — Accessibility
 
 - Accessible contribution pages or contact information.
-- Available contribution instructions.
+- Concrete contribution instructions.
 - Documented participation requirements or restrictions.
 
-### AC-04 — Functionality
+#### CC-04 — Functionality
 
-Is there verifiable evidence that the funding channel
-is operational?
-
-Evidence:
-
-- Observable availability of the funding mechanism.
-- Published records of financial contributions.
-- Published examples of funded activities or agreements.
+- Dated evidence of financial contributions.
+- Published examples of funded activities.
+- Published funding agreements or implementation results.
 
 An accessible funding mechanism does not necessarily
-demonstrate successful financial transactions.
+demonstrate actual use.
+
+## Project-level criteria
+
+These criteria assess funding readiness across the
+project's funding channels.
+
+| ID | Criterion | Assessment question |
+|---|---|---|
+| PC-01 | Discoverability | Can potential contributors find information about funding the project? |
+| PC-02 | Funding needs | Does the project explain its funding needs and why funding is required? |
+| PC-03 | Funding opportunities | Does the project explain the available funding opportunities? |
+| PC-04 | Use of funds | Does the project explain how funding is intended to be used? |
+| PC-05 | Accessibility | Does the project provide accessible contribution processes? |
+| PC-06 | Trust | Does the project provide information about financial responsibility and relevant conditions? |
+| PC-07 | Accountability | Does the project report on the use and results of funding? |
+
+### Evidence requirements
+
+#### PC-01 — Discoverability
+
+- Funding information on official project resources.
+- Clear navigation to funding opportunities.
+
+#### PC-02 — Funding needs
+
+- Published funding needs.
+- Explanation of why funding is required.
+- Current funding objectives.
+
+#### PC-03 — Funding opportunities
+
+- Description of available funding channels.
+- Intended contributors.
+- Contribution instructions.
+
+#### PC-04 — Use of funds
+
+- Published funding objectives.
+- Fundable activities or development priorities.
+- Published information about expenditure.
+
+#### PC-05 — Accessibility
+
+- Documented contribution processes.
+- Accessible contact or contribution mechanisms.
+- Published participation requirements.
+
+#### PC-06 — Trust
+
+- Identification of responsible organisations.
+- Governance and financial responsibilities.
+- Relevant terms and conditions.
+
+#### PC-07 — Accountability
+
+- Published financial or activity reports.
+- Dated information about funding results.
+- Traceable relationships between funding and outcomes.
 
 ## Application
 
-Each applicable criterion is assessed separately
-for each funding channel.
+- Channel-level criteria provide evidence for assigning one score to each funding channel.
+- Project-level criteria are scored independently.
+- Evidence may support multiple criteria.
+- Project-level scores are not calculated by aggregating funding channel scores.
+- Missing evidence and assessment limitations must be documented.
 
-Findings must include evidence, an assessment outcome
-and a rationale.
+## Scoring
 
-The absence of publicly available evidence does not
-necessarily demonstrate the absence of a funding channel.
-
-## Assessment boundaries
-
-Assessments must not require:
-
-- Financial transactions.
-- Submission of forms.
-- Contractual commitments.
-- Access to confidential information.
-- Contact with funding recipients.
+Scoring levels, evidence thresholds and decision rules
+are defined in [SCORING.md](SCORING.md).
 
 ## Machine-readable representation
 
-Each criterion has a stable identifier and is intended
-to support a machine-readable representation.
+Each criterion has a unique and stable identifier.
 
-Decision rules and evidence requirements will be
-defined before automated assessment is introduced.
+Criterion definitions and evidence requirements are
+intended to support machine-readable representations
+and automated assessments.
