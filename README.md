@@ -11,6 +11,7 @@ It aims to establish a common vocabulary for understanding funding channels and 
 ## Documentation
 
 - [Funding Channels Model](MODEL.md) — Definitions, classification and characteristics of funding channels.
+- [Assessment methodology](ASSESSMENT.md) — Methodology and criteria for evidence-based assessments.
 
 ## Scope
 
