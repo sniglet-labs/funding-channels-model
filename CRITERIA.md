@@ -109,15 +109,11 @@ project's funding channels.
 
 ## Application
 
-- Channel-level criteria are evaluated separately for
-  each funding channel.
-- Project-level criteria are evaluated across relevant
-  funding channels.
+- Channel-level criteria provide evidence for assigning one score to each funding channel.
+- Project-level criteria are scored independently.
 - Evidence may support multiple criteria.
-- Project-level results are not calculated by aggregating
-  channel-level results.
-- Missing evidence and assessment limitations must be
-  documented.
+- Project-level scores are not calculated by aggregating funding channel scores.
+- Missing evidence and assessment limitations must be documented.
 
 ## Scoring
 
