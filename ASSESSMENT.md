@@ -6,7 +6,34 @@ The assessment provides a structured and evidence-based
 approach to evaluating the current implementation of
 funding channels for open source software.
 
-The assessment is based on the [Funding Channels Model](MODEL.md).
+The assessment is based on the
+[Funding Channels Model](MODEL.md).
+
+## Assessment scope
+
+The assessment examines publicly available information
+and observable funding mechanisms.
+
+The assessment does not evaluate financial performance,
+financial sustainability or internal financial flows.
+
+## Assessment levels
+
+### Channel assessment
+
+Evaluates the implementation of each funding channel
+defined in the Funding Channels Model.
+
+Each funding channel is assessed independently.
+
+### Project assessment
+
+Evaluates how the project communicates, facilitates
+and accounts for funding opportunities across its
+funding channels.
+
+The project assessment is not an aggregation of
+individual funding channel scores.
 
 ## Assessment principles
 
@@ -16,49 +43,49 @@ The assessment is based on the [Funding Channels Model](MODEL.md).
 - Make findings transparent and reproducible.
 - Document uncertainties and limitations.
 - Do not prescribe specific funding channels.
+- Avoid double counting financial contributions.
 
-## Assessment dimensions
+## Assessment criteria
 
-| ID | Dimension | Assessment question |
-|---|---|---|
-| AD-01 | Discoverability | Can potential contributors find the funding channel? |
-| AD-02 | Clarity | Is the funding channel clearly explained? |
-| AD-03 | Accessibility | Can potential contributors use the funding channel? |
-| AD-04 | Functionality | Is there evidence that the funding channel works? |
+Assessment criteria are defined in
+[CRITERIA.md](CRITERIA.md).
 
-## Assessment outcomes
+## Scoring
 
-Each assessment criterion has one of the following outcomes:
-
-| Outcome | Description |
-|---|---|
-| Met | Evidence demonstrates that the criterion is met. |
-| Partially met | Evidence demonstrates partial fulfilment. |
-| Not met | Evidence demonstrates that the criterion is not met. |
-| Insufficient evidence | Available evidence does not support a conclusion. |
-| Not applicable | The criterion does not apply. |
+Assessment scores and decision rules are defined in
+[SCORING.md](SCORING.md).
 
 ## Evidence
 
-Each finding should include:
+Each evidence record includes:
 
-- Funding channel identifier
-- Assessment criterion identifier
-- Assessment outcome
+- Unique evidence identifier
 - Source reference
 - Observation date
-- Observation
-- Rationale
+- Source type
+- Factual observation
 - Limitations, where applicable
+
+Each assessment finding includes:
+
+- Funding channel or assessment criterion identifier
+- Assessment outcome
+- Evidence identifiers
+- Rationale
+- Uncertainties, where applicable
+
+The absence of publicly available evidence does not
+necessarily demonstrate the absence of a funding channel.
 
 ## Assessment process
 
 1. Define the assessment scope.
-2. Identify available funding channels.
+2. Identify and examine relevant public sources.
 3. Collect and verify evidence.
-4. Evaluate applicable assessment criteria.
-5. Document findings and limitations.
-6. Report the assessment results.
+4. Assess individual funding channels.
+5. Assess project-level criteria.
+6. Document findings and limitations.
+7. Report the assessment results.
 
 ## Reproducibility
 
@@ -70,22 +97,15 @@ Each assessment records:
 - Assessment methodology version
 - Assessor
 - Evidence sources
+- Repository revision, where available
 
 ## Automation
 
-Assessment criteria and findings are intended to support
-machine-readable representations using YAML and JSON Schema.
+Assessment definitions and findings are intended to
+support machine-readable representations.
 
-Each criterion should have:
-
-- A unique and stable identifier
-- An unambiguous assessment question
-- Explicit evidence requirements
-- Defined assessment outcomes
-- Defined decision rules
-
-Automated assessments must distinguish verified findings
-from assumptions and insufficient evidence.
+Automated assessments must distinguish verified
+observations, interpretations and insufficient evidence.
 
 ## Limitations
 
@@ -94,3 +114,6 @@ at the time of assessment.
 
 It does not constitute certification, a financial audit
 or a guarantee of sustainable funding.
+
+Assessments must not involve financial transactions,
+form submissions or contractual commitments.
